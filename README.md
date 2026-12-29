@@ -13,7 +13,7 @@
 ```text
 $ whoami
 ────────────────────────────────────────────────────────────────────────────
-NAME            Sanika Patil (@sanika-analytics)
+NAME            Sanika Patil (@sanikapatil-fin)
 DESK            Risk Analytics | Equity Research
 INTERNSHIP      Equity Research Intern, Millennium Money Finance (2026)
 PROGRAM         PGDM Finance, N. L. Dalmia (Batch 2025-2027)
@@ -51,17 +51,17 @@ BI & TERMINAL Power BI, Excel (XLOOKUP, Pivots), Bloomberg    ██████
 > **Basel Green Zone — 99% VaR & CVaR validated on a ₹1 Cr NSE portfolio over a 250-day rolling backtest**  
 > **VaR & Risk Analytics Model** · `Python` · `NumPy` · `Pandas` · `yfinance`  
 > Built a Python tool computing 99% Historical VaR, Parametric VaR (`Z = 2.326`), and CVaR (Expected Shortfall) using log returns across a 10-stock NSE portfolio (`₹1 Crore` notional); backtested exception rates on a 250-day rolling window in the Basel Green Zone with return histograms and stock correlation heatmaps.  
-> [View Repository →](https://github.com/sanika-analytics/var-risk-model)
+> [View Repository →](https://github.com/sanikapatil-fin/var-risk-model)
 
 > **Weighted credit-quality ranking across 8 Indian NBFCs over a 5-year cycle**  
 > **Credit Risk Scorecard, Indian NBFCs** · `Excel` · `Power BI`  
 > Compiled 5 years of annual disclosures from Screener.in across 8 Indian NBFCs on 6 metrics (`GNPA%`, `ROA`, `Capital Adequacy Ratio`, `D/E`, `ROE`, `Net Profit Margin`), scoring each issuer 1–10 against industry benchmarks in a weighted Excel model paired with a Power BI dashboard surfacing NPA trend lines, a risk scatter plot, and the top 3 creditworthy NBFCs.  
-> [View Repository →](https://github.com/sanika-analytics/nbfc-credit-risk-scorecard)
+> [View Repository →](https://github.com/sanikapatil-fin/nbfc-credit-risk-scorecard)
 
 > **2,565 rolling betas per stock tested across 44 Nifty 50 constituents over 11.5 years**  
 > **Rolling Beta Stability Analysis, Nifty 50** · `Excel` · `Stats`  
 > Produced 2,565 rolling beta estimates for each of 44 Nifty 50 stocks across an 11.5-year window to test static-beta stability across market regimes; measured dispersion via standard deviation, range, and coefficient of variation, confirming Healthcare & Telecom as most stable and Energy & Mining as least stable via paired `t`-tests, one-sample `t`-tests, and Kruskal-Wallis tests.  
-> [View Repository →](https://github.com/sanika-analytics/nifty50-rolling-beta-stability)
+> [View Repository →](https://github.com/sanikapatil-fin/nifty50-rolling-beta-stability)
 
 ### `TELEMETRY`
 
