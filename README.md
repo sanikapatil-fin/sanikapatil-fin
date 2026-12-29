@@ -2,18 +2,20 @@
 
 <!-- STACK BADGES: Bloomberg Amber (#FFB000) / Obsidian (#0A0D12) -->
 <div align="left">
+  <a href="https://www.linkedin.com/in/sanikapatilfin/"><img src="https://img.shields.io/badge/in-LinkedIn-0A0D12?style=flat-square&labelColor=FFB000" alt="LinkedIn" /></a>
+  <a href="mailto:sanika.anil.patil@nldalmia.edu.in"><img src="https://img.shields.io/badge/Email-0A0D12?style=flat-square&logo=gmail&logoColor=FFB000" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Python-FFB000?style=flat-square&logo=python&logoColor=0A0D12" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-FFB000?style=flat-square&logo=postgresql&logoColor=0A0D12" alt="SQL" />
   <img src="https://img.shields.io/badge/Power_BI-FFB000?style=flat-square&logo=powerbi&logoColor=0A0D12" alt="Power BI" />
   <img src="https://img.shields.io/badge/Excel-FFB000?style=flat-square&logo=microsoftexcel&logoColor=0A0D12" alt="Excel" />
   <img src="https://img.shields.io/badge/Bloomberg_BMC-FFB000?style=flat-square&logo=bloomberg&logoColor=0A0D12" alt="Bloomberg BMC" />
-  <a href="mailto:sanika.anil.patil@nldalmia.edu.in"><img src="https://img.shields.io/badge/Email-0A0D12?style=flat-square&logo=gmail&logoColor=FFB000" alt="Email" /></a>
 </div>
 
 ```text
 $ whoami
 ────────────────────────────────────────────────────────────────────────────
 NAME            Sanika Patil (@sanikapatil-fin)
+LINKEDIN        https://www.linkedin.com/in/sanikapatilfin/
 DESK            Risk Analytics | Equity Research
 INTERNSHIP      Equity Research Intern, Millennium Money Finance (2026)
 PROGRAM         PGDM Finance, N. L. Dalmia (Batch 2025-2027)
