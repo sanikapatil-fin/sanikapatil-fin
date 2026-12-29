@@ -1,4 +1,4 @@
-![banner](./risk-banner.svg)
+![banner](./risk-banner.svg?v=2)
 
 <!-- STACK BADGES: Bloomberg Amber (#FFB000) / Obsidian (#0A0D12) -->
 <div align="left">
@@ -40,29 +40,29 @@ BI & TERMINAL Power BI, Excel (XLOOKUP, Pivots), Bloomberg    ██████
 
 ### `EXPERIENCE`
 
-> **DCF Valuation, Fund Risk Attribution & Earnings Coverage across Indian Equities**  
-> **Equity Research Intern — Millennium Money Finance** · `2026`  
-> - Built 3 DCF valuation models (*Arihant Capital Markets*, *LIC Housing Finance*, *IRB InvIT Fund*) with CAPM-based WACC, FCFF projections, and perpetuity-growth terminal values, cross-checked via football-field valuation (`P/BV`, `EV/EBITDA`, peer comparables).  
-> - Benchmarked 2 mutual funds across 8 risk-adjusted metrics (Std. Dev., Sharpe, Sortino, Beta, Alpha, Max Drawdown, Expense Ratio, Portfolio Turnover) over `1Y`, `3Y`, `5Y`, and since-inception windows.  
+> **DCF Valuation, Fund Risk Attribution & Earnings Coverage across Indian Equities**
+> **Equity Research Intern — Millennium Money Finance** · `2026`
+> - Built 3 DCF valuation models (*Arihant Capital Markets*, *LIC Housing Finance*, *IRB InvIT Fund*) with CAPM-based WACC, FCFF projections, and perpetuity-growth terminal values, cross-checked via football-field valuation (`P/BV`, `EV/EBITDA`, peer comparables).
+> - Benchmarked 2 mutual funds across 8 risk-adjusted metrics (Std. Dev., Sharpe, Sortino, Beta, Alpha, Max Drawdown, Expense Ratio, Portfolio Turnover) over `1Y`, `3Y`, `5Y`, and since-inception windows.
 > - Summarized Q4 and full-year FY26 earnings calls for *Avalon Technologies*, *INOX India*, and *Godavari Power* into 3 one-page investor reports.
 
 ### `SELECTED WORK`
 
-> **Basel Green Zone — 99% VaR & CVaR validated on a ₹1 Cr NSE portfolio over a 250-day rolling backtest**  
-> **VaR & Risk Analytics Model** · `Python` · `NumPy` · `Pandas` · `yfinance`  
-> Built a Python tool computing 99% Historical VaR, Parametric VaR (`Z = 2.326`), and CVaR (Expected Shortfall) using log returns across a 10-stock NSE portfolio (`₹1 Crore` notional); backtested exception rates on a 250-day rolling window in the Basel Green Zone with return histograms and stock correlation heatmaps.  
+> **Basel Green Zone — 99% VaR & CVaR validated on a ₹1 Cr NSE portfolio over a 250-day rolling backtest**
+> **VaR & Risk Analytics Model** · `Python` · `NumPy` · `Pandas` · `yfinance`
+> Built a Python tool computing 99% Historical VaR, Parametric VaR (`Z = 2.326`), and CVaR (Expected Shortfall) using log returns across a 10-stock NSE portfolio (`₹1 Crore` notional); backtested exception rates on a 250-day rolling window in the Basel Green Zone with return histograms and stock correlation heatmaps.
 > [View Repository →](https://github.com/sanikapatil-fin/var-risk-model)
 
-> **Weighted credit-quality ranking across 8 Indian NBFCs over a 5-year cycle**  
-> **Credit Risk Scorecard, Indian NBFCs** · `Excel` · `Power BI`  
-> Compiled 5 years of annual disclosures from Screener.in across 8 Indian NBFCs on 6 metrics (`GNPA%`, `ROA`, `Capital Adequacy Ratio`, `D/E`, `ROE`, `Net Profit Margin`), scoring each issuer 1–10 against industry benchmarks in a weighted Excel model paired with a Power BI dashboard surfacing NPA trend lines, a risk scatter plot, and the top 3 creditworthy NBFCs.  
+> **Weighted credit-quality ranking across 8 Indian NBFCs over a 5-year cycle**
+> **Credit Risk Scorecard, Indian NBFCs** · `Excel` · `Power BI`
+> Compiled 5 years of annual disclosures from Screener.in across 8 Indian NBFCs on 6 metrics (`GNPA%`, `ROA`, `Capital Adequacy Ratio`, `D/E`, `ROE`, `Net Profit Margin`), scoring each issuer 1–10 against industry benchmarks in a weighted Excel model paired with a Power BI dashboard surfacing NPA trend lines, a risk scatter plot, and the top 3 creditworthy NBFCs.
 > [View Repository →](https://github.com/sanikapatil-fin/nbfc-credit-risk-scorecard)
 
-> **2,565 rolling betas per stock tested across 44 Nifty 50 constituents over 11.5 years**  
-> **Rolling Beta Stability Analysis, Nifty 50** · `Excel` · `Stats`  
-> Produced 2,565 rolling beta estimates for each of 44 Nifty 50 stocks across an 11.5-year window to test static-beta stability across market regimes; measured dispersion via standard deviation, range, and coefficient of variation, confirming Healthcare & Telecom as most stable and Energy & Mining as least stable via paired `t`-tests, one-sample `t`-tests, and Kruskal-Wallis tests.  
+> **2,565 rolling betas per stock tested across 44 Nifty 50 constituents over 11.5 years**
+> **Rolling Beta Stability Analysis, Nifty 50** · `Excel` · `Stats`
+> Produced 2,565 rolling beta estimates for each of 44 Nifty 50 stocks across an 11.5-year window to test static-beta stability across market regimes; measured dispersion via standard deviation, range, and coefficient of variation, confirming Healthcare & Telecom as most stable and Energy & Mining as least stable via paired `t`-tests, one-sample `t`-tests, and Kruskal-Wallis tests.
 > [View Repository →](https://github.com/sanikapatil-fin/nifty50-rolling-beta-stability)
 
 ### `TELEMETRY`
 
-![Portfolio and Research Telemetry](./telemetry.svg)
+![Portfolio and Research Telemetry](./telemetry.svg?v=2)
