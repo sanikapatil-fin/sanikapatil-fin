@@ -65,6 +65,4 @@ BI & TERMINAL Power BI, Excel (XLOOKUP, Pivots), Bloomberg    ██████
 
 ### `TELEMETRY`
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=sanika-analytics&show_icons=true&bg_color=0A0D12&title_color=FFB000&text_color=E8E6E3&icon_color=FFB000&border_color=1C2128" alt="GitHub Stats" />
-</div>
+![Portfolio and Research Telemetry](./telemetry.svg)

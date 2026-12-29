@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Sanika Patil — Risk Analytics and Equity Research">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0D12" />
+      <stop offset="100%" stop-color="#0F141C" />
+    </linearGradient>
+    <linearGradient id="amberArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB000" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFB000" stop-opacity="0.0" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#131923" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="899" height="219" rx="8" fill="url(#bgGrad)" stroke="#1C2128" stroke-width="1" />
+  <rect x="1" y="33" width="898" height="152" fill="url(#grid)" opacity="0.75" />
+
+  <!-- Top Terminal Header Strip -->
+  <path d="M 8 1 L 892 1 Q 899 1 899 8 L 899 33 L 1 33 L 1 8 Q 1 1 8 1 Z" fill="#11161F" />
+  <line x1="1" y1="33" x2="899" y2="33" stroke="#1C2128" stroke-width="1" />
+
+  <!-- Command Badge -->
+  <rect x="16" y="7" width="82" height="19" rx="3" fill="#FFB000" />
+  <text x="57" y="20" text-anchor="middle" fill="#0A0D12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">RISK &lt;GO&gt;</text>
+
+  <text x="110" y="20" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">TERMINAL // @SANIKA-ANALYTICS</text>
+
+  <!-- Right Live Status -->
+  <circle cx="668" cy="16.5" r="4" fill="#2EA043" />
+  <text x="882" y="20" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">BASEL GREEN ZONE · MUMBAI (NSE)</text>
+
+  <!-- Left Amber Accent Bar -->
+  <rect x="24" y="54" width="4" height="112" rx="2" fill="#FFB000" />
+
+  <!-- Identity & Desk -->
+  <text x="44" y="88" fill="#F2F0EC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="1.5">SANIKA PATIL</text>
+
+  <text x="44" y="116" fill="#FFB000" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.1">RISK ANALYTICS  //  EQUITY RESEARCH  //  VALUATION</text>
+
+  <text x="44" y="144" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">PGDM Finance, N. L. Dalmia (2025–27)  ·  Equity Research Intern, Millennium Money Finance</text>
+
+  <text x="44" y="164" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">GARP FRM Part I (Pursuing)  ·  NISM VII / VIII / XV  ·  Bloomberg BMC &amp; BFF  ·  ICAI CA Foundation</text>
+
+  <!-- Mini VaR Monitor Box (Top-Right, clear of lower lines) -->
+  <rect x="652" y="47" width="224" height="75" rx="5" fill="#0D1219" stroke="#1C2128" stroke-width="1" />
+  <text x="664" y="63" fill="#FFB000" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">99% VaR MONITOR · Z = 2.326</text>
+  <text x="864" y="63" text-anchor="end" fill="#2EA043" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+
+  <!-- VaR Threshold Line -->
+  <line x1="664" y1="106" x2="864" y2="106" stroke="#F85149" stroke-width="1" stroke-dasharray="3,3" opacity="0.8" />
+  <!-- Return Curve & Fill -->
+  <polygon points="664,112 664,96 684,91 704,95 724,84 744,88 764,78 784,83 804,74 824,79 844,72 864,75 864,112" fill="url(#amberArea)" />
+  <polyline points="664,96 684,91 704,95 724,84 744,88 764,78 784,83 804,74 824,79 844,72 864,75" fill="none" stroke="#FFB000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Bottom Blotter Ticker Tape -->
+  <path d="M 1 185 L 899 185 L 899 212 Q 899 219 892 219 L 8 219 Q 1 219 1 212 Z" fill="#0E131B" />
+  <line x1="1" y1="185" x2="899" y2="185" stroke="#1C2128" stroke-width="1" />
+
+  <text x="24" y="206" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">
+    <tspan fill="#FFB000" font-weight="700">NSE PORTFOLIO</tspan><tspan fill="#8B949E"> INR 1.00 Cr   </tspan>
+    <tspan fill="#1C2128">|   </tspan>
+    <tspan fill="#FFB000" font-weight="700">BACKTEST</tspan><tspan fill="#8B949E"> 250D ROLLING   </tspan>
+    <tspan fill="#1C2128">|   </tspan>
+    <tspan fill="#FFB000" font-weight="700">NBFC CREDIT</tspan><tspan fill="#8B949E"> 8 ISSUERS × 5Y   </tspan>
+    <tspan fill="#1C2128">|   </tspan>
+    <tspan fill="#FFB000" font-weight="700">NIFTY 50 BETAS</tspan><tspan fill="#8B949E"> 44 × 2,565</tspan>
+  </text>
+</svg>
